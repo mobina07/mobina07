@@ -28,4 +28,4 @@ Real-time parking slot detection with embedded sensors.
 
 **Cloud:** AWS · Docker · Terraform · Render · Vercel
 
-AWS Certified Cloud Practitioner · [LinkedIn](https://www.linkedin.com/in/mobina-mohammad-315347365/) · mobinamohammed180@gmail.com
+AWS Certified Cloud Practitioner · [LinkedIn](https://www.linkedin.com/in/mobina-mohammad/) · mobinamohammed180@gmail.com
